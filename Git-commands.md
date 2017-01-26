@@ -52,7 +52,7 @@ $ git push origin <your branch>
 ```
 
 # How to bring changes from `development`
-
+## Rebase
 *Development* branch can always change, so if you branched out on day 24 and today is day 28, `development` won't be the same.
 Probably, you already have work in your branch, so, before making your *pull request*, you have to bring those changes from `development` to your branch.
 
@@ -72,6 +72,7 @@ $ git add -A
 $ git rebase --continue
 ```
 
+## Merge
 Another (more popular way) is to straightforwardly *merge* `development` in your branch by pulling it
 ```bash
 $ git pull origin development
