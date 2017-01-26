@@ -2,8 +2,10 @@
 
 Go to your working directory and put the following commands: 
 
-`git config --global user.name "<your github user>"`
-`git config --global user.name "<your github primary e-mail>"`
+```bash
+$ git config --global user.name "<your github user>"`
+$ git config --global user.name "<your github primary e-mail>"
+```
 
 # How to create a new branch
 
