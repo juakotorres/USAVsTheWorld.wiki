@@ -3,7 +3,7 @@
 Go to your working directory and put the following commands: 
 
 ```bash
-$ git config --global user.name "<your github user>"`
+$ git config --global user.name "<your github user>"
 $ git config --global user.name "<your github primary e-mail>"
 ```
 
@@ -69,9 +69,6 @@ For that, you can do the following:
 * Run 
 ```bash
 $ git add -A
-```
-* Run
-```
 $ git rebase --continue
 ```
 
